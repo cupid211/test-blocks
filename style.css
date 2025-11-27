@@ -10,28 +10,32 @@
     font-size: 16px;
     font-family: "Montserrat";
     font-weight: 400;
-    letter-spacing: -0.5px;
+    letter-spacing: -0.7px;
+    transition: all 0.3s ease;
 }
 
-h3{
+h3 {
     font-size: 35px;
     font-weight: 400;
 }
 
-h4{
+h4 {
     font-size: 22px;
-    font-weight: 500;
+    font-weight: 600;
 }
+
 /*confirm-info----------------------------------------*/
-#confirm-info{
-    height: 100vh;
+#confirm-info {
+    min-height: 100vh;
     display: flex;
     align-items: center;
 }
+
 #levels {
     width: 100%;
     display: flex;
     justify-content: center;
+    flex-wrap: wrap;
     gap: 35px;
 }
 
@@ -41,12 +45,13 @@ h4{
     align-items: end;
     width: 350px;
     padding: 35px 30px;
-    border-radius: 25px;
+    border-radius: 15px;
     -webkit-box-shadow: -5px 7px 10px 2px rgba(127, 127, 127, 0.17);
     -moz-box-shadow: -5px 7px 10px 2px rgba(127, 127, 127, 0.17);
     box-shadow: -5px 7px 10px 2px rgba(127, 127, 127, 0.17);
 }
-.level>h4{
+
+.level>h4 {
     margin-top: 10px;
 }
 
@@ -72,7 +77,8 @@ h4{
     height: 50px;
     border-radius: 100%;
 }
-.requirements{
+
+.requirements {
     list-style: none;
     display: flex;
     flex-direction: column;
@@ -81,19 +87,63 @@ h4{
     margin-top: 10px;
     margin-bottom: 25px;
 }
-.requirements>li{
+
+.requirements>li {
     display: flex;
     align-items: center;
     gap: 10px;
 }
-.check{
+
+.check {
     width: 18px;
 }
-.uncheck{
+
+.uncheck {
     width: 15px;
 }
 
-.level>span{
+.level>span {
     display: block;
     margin-top: auto;
+}
+
+/*Adaptation----------------------------------------*/
+@media screen and (max-width:769px) {
+    * {
+        font-size: 14px;
+    }
+
+    h3 {
+        font-size: 28px;
+    }
+
+    h4 {
+        font-size: 18px;
+    }
+
+    .level {
+        width: 300px;
+    }
+
+    .level-star {
+        width: 40px;
+        height: 40px;
+    }
+}
+@media screen and (max-width:650px){
+
+     h3 {
+        font-size: 26px;
+    }
+
+    h4 {
+        font-size: 17px;
+    }
+    #confirm-info{
+        padding: 50px 0;
+    }
+    .level {
+        width: 280px;
+        padding: 25px 20px;
+    }
 }
